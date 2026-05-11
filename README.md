@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Asset Tracker Pro
 
 A full-stack investment portfolio tracker with real-time market data, analytics, and news.
@@ -66,3 +67,7 @@ asset-tracker-pro/
         ├── pages/      # Dashboard, Portfolio, Market, News, Analytics, Alerts
         └── utils/      # api.js, formatters.js
 ```
+=======
+# asset-tracker-pro
+asset-tracker-pro
+>>>>>>> 9571066e0a90123e291e889290cd358a6051be83
